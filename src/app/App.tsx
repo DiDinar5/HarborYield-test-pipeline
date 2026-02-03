@@ -41,7 +41,7 @@ export default function App() {
             <Sparkles className="h-4 w-4 text-teal-400" />
             <span className="text-sm font-semibold text-teal-400">Real World Asset Dashboard</span>
           </div>
-          <h1 className="text-4xl md:text-6xl font-bold text-white mb-4 bg-gradient-to-r from-white via-gray-100 to-gray-400 bg-clip-text text-transparent">
+          <h1>
             Invest in Tokenized RWAs
           </h1>
           <p className="text-xl text-gray-400 max-w-2xl mx-auto">
